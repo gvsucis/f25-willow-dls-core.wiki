@@ -1,1 +1,1 @@
-For deliverables such as feasibility study, sprint reports, presentations.
+For deliverables such as sprint reports and presentations.
