@@ -1,1 +1,0 @@
-[Initial Meeting](https://drive.google.com/file/d/1jTwBHlmHm0BZyDJovz6iY3SbDR7KSmeb/view?usp=sharing)
