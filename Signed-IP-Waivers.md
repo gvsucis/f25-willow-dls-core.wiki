@@ -4,7 +4,7 @@ Kevin Dai:
 
 Grant Gordon:
 
-[signedIPWaiver_f25-1.pdf](https://github.com/user-attachments/files/22284136/signedIPWaiver_f25-1.pdf)
+[Signed IP Waiver](https://github.com/user-attachments/files/22284136/signedIPWaiver_f25-1.pdf)
 
 Justin Ott:
 
