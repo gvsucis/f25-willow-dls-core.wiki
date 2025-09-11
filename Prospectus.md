@@ -38,12 +38,22 @@ This project focuses on the development of a Unit Test Framework for Digital Log
 
 # Relevant Ethical Principles
 1.01 Accept full responsibilities of their own work
+
 3.01 Strive for high quality, acceptable cost, and a reasonable schedule, ensuring the product is usable and reliable.
+
 3.10 Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
 3.11 Ensure adequate documentation, including significant problems discovered and solutions adopted, for any project on which they work.
+
 5.01 Ensure good management for any project on which they work, including effective procedures for promotion of quality and reduction of risk.
+
 7.03 Credit fully the work of others and refrain from taking undue credit.
+
 7.04. Review the work of others in an objective, candid, and properly- documented way.
+
 8.02 Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+
 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
+
