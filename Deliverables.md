@@ -1,1 +1,0 @@
-For deliverables such as sprint reports and presentations.
