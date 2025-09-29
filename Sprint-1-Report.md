@@ -9,31 +9,31 @@ Kevin is enjoying working with his team to try to figure out the intricacies of 
 
 Grant
 
-Justin
+Justin is enjoying working with his team to try to work around issues within this project. While having a hard time wrapping his head around the parts of this project and actually staying motivated to work on this project, this team is making it easy to work together since we all have a similar goal within this project. The team has proven that if anyone needs additional help or time, they can come together to provide it.
 
 # Problems Encountered 
 For Kevin, most of the problems lied within trying to wrap his head around some of the technical aspects of the Digital Logic Simulator. He is trying to find the bugs that exist in the code that The Sponsor spoke about, however it is difficult to identify them. One of the ways we can identify these bugs are with designing our own circuits to test, however, without expertise in some Computer Engineering, it is difficult to test and create unit tests. Working with the team has helped everyone learn the technical skills. While still very fuzzy on some of the details, the group is slowly working on fully grasping the ideas presented in these tasks.
 
 Grant 
 
-Justin
+For Justin, the main problems that arose were simply that this project is almost completely done, which is something he has never experienced, almost always starting from a completely blank slate. This leads to issues when trying to find bugs that we are told exist but are having issues trying to find. Working with the team has helped come together to expand everyone's skills within this project, and we are slowly getting to the point that we have a deeper understanding of it as a whole.
 
 # Projected Progress
 Kevin, like the others in the group has had a busy start of the semester, not only in school, but primarily in personal matters. There has been a slow start with this project, considering it has been hard for the whole group to understand what our goal for implementation is. However, they are working hard to catch up to pace and get the ball rolling on this project.
 
 Grant 
 
-Justin
+Justin, has a very busy plate this semester as he is taking the rest of his regular classes so that after this semester, he will only have an internship for 490 left before he can graduate. This has led to a very slow start on this project due to the fact that, after doing the work for his other projects, he barely has time to sleep. However, now that the team has a better understanding of the codebase and project details, he will be able to spend more productive time on this project.
 
 # Burndown Chart
-[image of burndown chart]
+<img width="1552" height="597" alt="image" src="https://github.com/user-attachments/assets/0f5a9490-dba1-40f1-986b-3b9dd7d51eb1" />
 
 # Teamwork Reflection 
 Kevin believes that the teamwork has been great during this first sprint. The team has gotten along and worked together well. The team's vision aligns with one another. In addition, the team also goes about problems they run into in a similar manner, and all agree the steps to take to deal with issues in our work.
 
 Grant 
 
-Justin
+Justin feels like this team has great teamwork, all being able to get along and work together. This team's goal with this project aligns well, and we all agree with what we are working on to get through this project for the sponsor to be satisfied with the outcome.
 
 # Conclusion
 Overall, the project is still in it's initial understanding phase. The team is still trying to understand exactly what they are responsible for implementing in this almost finished code base. The project seems very completed already so trying to find bugs within the code has been difficult, as well as difficult to test for due to our inexperience in the topic. Despite that, the team is working diligently to understanding the technical aspects and move forward in identifying the parts of the code that needs reworking. The team members are getting more momentum on the project and plan to catch up on things, as well as go beyond expectations in the next sprint.
