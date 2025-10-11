@@ -5,3 +5,4 @@
 | 2025-09-16 | Review Progress, Scope of Success, First Steps | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording](https://drive.google.com/file/d/1YJMGz-IbSpCBn7_zJbE4-C2KLUoetieq/view?usp=sharing)  |
 | 2025-09-23 | Update | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
 | 2025-09-30 | Skipped | |  |
+| 2025-10-7 | Ripple Adder Implementation | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
