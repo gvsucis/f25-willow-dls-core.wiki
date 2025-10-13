@@ -1,1 +1,1 @@
-[Google Slides link to Sprint 2 Presentation] (https://docs.google.com/presentation/d/1OjXhmLFeFQKNUGomRE2eu98WhynmEmdQPn4MOgqAFPY/edit?usp=sharing)
+[Google Slides link to Sprint 2 Presentation](https://docs.google.com/presentation/d/1OjXhmLFeFQKNUGomRE2eu98WhynmEmdQPn4MOgqAFPY/edit?usp=sharing)
