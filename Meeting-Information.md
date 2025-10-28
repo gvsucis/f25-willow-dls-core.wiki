@@ -8,4 +8,4 @@
 | 2025-10-07 | Ripple Adder Implementation | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
 | 2025-10-14 | JLSLoader.ts progress and sprint 3 projection | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
 | 2025-10-21 | Skipped - Fall Break | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
-| 2025-10-28 | Sprint 3 Update - JLS Loader | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
+| 2025-10-28 | Sprint 3 Update - JLS Loader, Line coverage tests, nand2tetris | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
