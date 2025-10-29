@@ -31,7 +31,7 @@ Kevin believes the teamwork is getting better because he believes everyone is on
 
 Grant
 
-Justin feels like the teamwork is doing great and everyone is working together towards the same goals and outlook on the project. The team is actually using Jira for its inteded benefits in sprint 4 and is excited to jump into these next two weeks with a very thought out plan and goal.
+Justin feels like the teamwork is doing great and everyone is working together towards the same goals and outlook on the project. The team is actually using Jira for its intended benefits in sprint 4 and is excited to jump into these next two weeks with a very thought out plan and goal.
 
 # Conclusion
 The project is finally getting some concrete progress done due to the bumps in the road we've encountered. The team has laid sprint 4 out nicely and are starting to feel like they actually have tasks that are split up well between group members. Collectively as a group, they are excited to go into Sprint 4 with a clear goal in mind and a clear split in the work they will be doing.
