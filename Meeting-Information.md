@@ -10,3 +10,4 @@
 | 2025-10-21 | Skipped - Fall Break | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
 | 2025-10-28 | Sprint 3 Update - JLS Loader, Line coverage tests, nand2tetris | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
 | 2025-11-04 | nand2tetris progress, catchup on last week meeting | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
+| 2025-11-11 | nand2tetris progress | [Meeting Notes](https://docs.google.com/document/d/16La-_v9x44W6AaI1vLv3HKxzwW2xgF9aGYa1FY778FM/edit?usp=sharing)  | [Recording]() |
