@@ -9,11 +9,11 @@
 - [Signed Client Agreement](Signed-Client-Agreement)
 - [Signed IP Waivers](Signed-IP-Waivers)
 
-### 📦 Deliverables
+## 📦 Deliverables
 - [Demo Video (TODO)](Demo-Video-(TODO))
 - [Final Report (TODO)](Final-Report-(TODO))
 
-#### 🏃 Sprint Reports
+## 🏃 Sprint Reports
 - [Sprint 1 Report](Sprint-1-Report)
 - [Sprint 2 Presentation](Sprint-2-Presentation)
 - [Sprint 3 Report](Sprint-3-Report)
