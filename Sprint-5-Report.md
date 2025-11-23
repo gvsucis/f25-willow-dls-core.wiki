@@ -1,37 +1,37 @@
 # Intended Progress
 
-The team's goal for the third sprint was to dissect the JLSLoader.ts file in order to support the new format of splitters in JLS. There were problems with how the old program parsed out bit widths for splitters, but naturally tests were failing because of the new format of components. If we could get the test working properly, then that would be great progress for the program in Sprint 3.
+The team's goal for the fifth sprint was to implement the nand2tetris suite. This included a new loader for the code base, new components that it requires, and a test suite for debugging and implementation. In addition to that, one of the most important things we needed to do as an open source project is to update the documentation for the users, as well as the contributors. This meant updated documentation for high level code elements, as well as the README.
 
 # Progress Reflection
-Kevin feels like we are finally getting some good practice on workflow such as Jira, meetings, and planning sprints. The actual work is starting to get split up properly with us having enough work to properly split.
+Kevin felt like progress was good, as we had designated tasks for the sprint and not just working all together on one thing. Progress was good, then more problems came from them and felt like we were in iteration hell. While new things were successfully being implemented, there were plenty of problems that came from it. He is worried that the total progress is not as much because of the problems the team ran into.
 
-Grant feels that the project has rapidly picked-up speed as we've grown more comfortable with the projects and tools we are using. As the team continues to effectively communicate and delegate tasks, we expect to increase our productivity as we now have clearer goals. 
+Grant 
 
-Justin feels like we are really starting to actually get a very strong grasp of what we are each working on and working on as a team. The work is being divided fairly and still allows for collaboration when needed or requested.
+Justin 
 
 # Problems Encountered 
-Kevin didn't encounter too many problems during this sprint. If there were some problems in the code, consulting the team would generally be enough to find a solution. The only problems that existed was the code not working, but that was to be expected at times. Working together with the team let us find a solution quickly.
+Kevin did not run into any problems while implementing the nand2tetris test suite, however The Sponsor found a problem within the splitter implementation from last sprint. He designed a circuit that broke it and has spent most of this sprint fixing that problem. It has become complex and there are a lot of problems with the wire widths so he is working hard on fixing it.
 
-Grant experienced permission issues with git but all problems have since been resolved and dev branches have been successfully set up for the team members. Other "problems" included the general issues that come with software development/ debugging, though these were resolved by working through specific bugs as a group. 
+Grant 
 
-Justin didn't encounter any problems that the other guys didn't encounter as well which was explained above to be expected errors in the code that we were told needed to be fixed. Which we either did as a team or pushed to sprint four depending on when they were found.
+Justin 
 
 # Projected Progress
-Kevin believes that the projected progress is going well compared to actual progress. We are now achieving the goals of each sprint promptly, along with planning out the Jira more to display our progress better. 
+Kevin's projected progress is being able to clean up the ongoing problem of the splitter. If he can get that fixed, then he'll be satisfied handing the project back to the sponsor.
 
-Grant projects progress to increase following this sprint. We were able to quickly achieve the goals for this sprint and flushed out clean actionable tasks for the upcoming sprints. We are now at a point of adding extra features. 
+Grant 
 
-Justin feels like the progress made is about what we would expect from college students during fall break and midterm week for this sprint in particular. Overall however, he feels like the progress is starting to actually show effects leading to us being able to now add the addition items that the sponsor wanted us to add after we fixed the issues from the last semester.
+Justin 
 
 # Burndown Chart
-<img width="1552" height="597" alt="image" src="https://github.com/user-attachments/assets/0f5a9490-dba1-40f1-986b-3b9dd7d51eb1" />
+<img width="1147" height="571" alt="Screenshot 2025-11-23 at 11 12 49 AM" src="https://github.com/user-attachments/assets/fc4d38c0-1a03-47fe-b3b7-a136bffc2f40" />
 
 # Teamwork Reflection 
-Kevin believes the teamwork is getting better because he believes everyone is on the same page and has like goals. The team flushing out Sprint 4 to be better and have better goals and better split work between the team. The team is excited to go into Sprint 4 with a better plan than they have had this semester.
+Kevin finds the teamwork to be continuously better due to us figuring out the flow of things and how we work. After the project was better flushed out, the team became very productive and meshed well.
 
 Grant has found that as the project continues teamwork is only improving. In addition to all teammates coming to this project with a similar mindset and expectations, we are all also much more aware of each others work-styles, communication styles, and abilities. 
 
 Justin feels like the teamwork is doing great and everyone is working together towards the same goals and outlook on the project. The team is actually using Jira for its intended benefits in sprint 4 and is excited to jump into these next two weeks with a very thought out plan and goal.
 
 # Conclusion
-The project is finally getting some concrete progress done due to the bumps in the road we've encountered. The team has laid sprint 4 out nicely and are starting to feel like they actually have tasks that are split up well between group members. Collectively as a group, they are excited to go into Sprint 4 with a clear goal in mind and a clear split in the work they will be doing.
+The project is wrapping up and members are working on cleaning up and fixing any last minute problems. What is left to do is to plan out the poster and get demos for the final presentation. 
