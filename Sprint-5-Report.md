@@ -29,9 +29,9 @@ Justin
 # Teamwork Reflection 
 Kevin finds the teamwork to be continuously better due to us figuring out the flow of things and how we work. After the project was better flushed out, the team became very productive and meshed well.
 
-Grant has found that as the project continues teamwork is only improving. In addition to all teammates coming to this project with a similar mindset and expectations, we are all also much more aware of each others work-styles, communication styles, and abilities. 
+Grant 
 
-Justin feels like the teamwork is doing great and everyone is working together towards the same goals and outlook on the project. The team is actually using Jira for its intended benefits in sprint 4 and is excited to jump into these next two weeks with a very thought out plan and goal.
+Justin 
 
 # Conclusion
 The project is wrapping up and members are working on cleaning up and fixing any last minute problems. What is left to do is to plan out the poster and get demos for the final presentation. 
