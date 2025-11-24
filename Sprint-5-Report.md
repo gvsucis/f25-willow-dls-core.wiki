@@ -7,21 +7,21 @@ Kevin felt like progress was good, as we had designated tasks for the sprint and
 
 Grant 
 
-Justin 
+Justin felt like progress was good, even though his designated tasks were basically just documentation and reformatting some files to allow for better user understanding and interaction. While this was not very productive coding wise I believe that these changes will allow for users to better understand and actually use Willow in the long run.
 
 # Problems Encountered 
 Kevin did not run into any problems while implementing the nand2tetris test suite, however The Sponsor found a problem within the splitter implementation from last sprint. He designed a circuit that broke it and has spent most of this sprint fixing that problem. It has become complex and there are a lot of problems with the wire widths so he is working hard on fixing it.
 
 Grant 
 
-Justin 
+Justin did not run into any problems while documenting any of the files, however, when he started designing demo circuits to show at the presentation he realized that he needed to remember what he learned in 350 to make circuits that would show the benefits of Willow over working through these by hand.
 
 # Projected Progress
 Kevin's projected progress is being able to clean up the ongoing problem of the splitter. If he can get that fixed, then he'll be satisfied handing the project back to the sponsor.
 
 Grant 
 
-Justin 
+Justin projected progress is finishing the ReadMe and file documentation and the three example circuits and tests to allow users to get a glimpse at what a working test and circuit look like before they make their own. When these are completed he will be satisfied handing the project back to the sponsor.
 
 # Burndown Chart
 <img width="1147" height="571" alt="Screenshot 2025-11-23 at 11 12 49 AM" src="https://github.com/user-attachments/assets/fc4d38c0-1a03-47fe-b3b7-a136bffc2f40" />
@@ -31,7 +31,7 @@ Kevin finds the teamwork to be continuously better due to us figuring out the fl
 
 Grant 
 
-Justin 
+Justin finds the teamwork to be even better than last sprint since we are all working on our respective parts allowing for quick completion of the tasks.
 
 # Conclusion
 The project is wrapping up and members are working on cleaning up and fixing any last minute problems. What is left to do is to plan out the poster and get demos for the final presentation. 
