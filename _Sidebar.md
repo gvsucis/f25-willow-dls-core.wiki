@@ -10,7 +10,7 @@
 - [Signed IP Waivers](Signed-IP-Waivers)
 
 ## 📦 Deliverables
-- [Poster (TODO)](Final-Poster-(TODO))
+- [Poster](Final-Poster)
 - [Demo Video (TODO)](Demo-Video-(TODO))
 - [Final Report (TODO)](Final-Report-(TODO))
 
