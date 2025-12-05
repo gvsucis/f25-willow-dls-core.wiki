@@ -12,7 +12,7 @@
 ## 📦 Deliverables
 - [Poster](Final-Poster)
 - [Demo Video (TODO)](Demo-Video-(TODO))
-- [Final Report (TODO)](Final-Report-(TODO))
+- [Final Report](Final-Report-(TODO))
 
 ## 🏃 Sprint Reports
 - [Sprint 1 Report](Sprint-1-Report)
